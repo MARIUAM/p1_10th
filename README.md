@@ -1,8 +1,18 @@
-# p1_10th
-p
+# C++ Practical: Student Grade Calculator
 
+## Objective
+To write a C++ program that inputs marks of five subjects, calculates total marks and percentage, and displays the student's grade.
 
+## Subjects
+1. Physics
+2. Chemistry
+3. Mathematics
+4. Computer
+5. English
 
+## C++ Source Code
+
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -67,3 +77,23 @@ int main()
 
     return 0;
 }
+```
+
+## Grade Criteria
+
+| Percentage | Grade |
+|---|---|
+| 80–100% | A1 |
+| 70–79% | A |
+| 60–69% | B |
+| 50–59% | C |
+| 40–49% | D |
+| 33–39% | E |
+| Below 33% | Out of Range |
+
+## Concepts Used
+- Variables
+- Input and Output
+- Arithmetic Operators
+- If-Else Statements
+- Percentage Calculation
